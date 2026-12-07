@@ -1,0 +1,5 @@
+## Database and founder-email approach
+
+The working sample contains **8 Indian tech companies and 16 public founder records**. I curated the companies for software/AI builders from official company pages, company profiles, investor profiles and Y Combinator's public company directory, and linked a source from each in-product profile. Funding stage is indicative. I store **no founder email addresses** and have not contacted anyone.
+
+For a live pilot, start with the company’s published work contact, team, press or careers page. If needed, use a domain-scoped finder such as Hunter, prefer published work addresses over guesses, preserve source/date/confidence, then confirm deliverability and manually review catch-all or uncertain results. Hunter Starter is listed at US$34/month for 2,000 credits; at one credit per successful Email Finder result, 1,000 successful lookups consume about US$17 of included quota (the minimum monthly charge is US$34). This is a planning estimate, not a guarantee of 1,000 deliverable contacts. No outreach was sent for this assignment.
